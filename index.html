@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#5a2399">
+  <title>Tire la Goupille ! · Chats contre Chiens</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📍</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="stage"><canvas id="game"></canvas></div>
+
+  <div id="hud-btns" class="hidden">
+    <button class="round" data-act="hint" title="Indice (H)">💡</button>
+    <button class="round" data-act="restart" title="Recommencer (R)">↺</button>
+    <button class="round" data-act="menu" title="Menu">☰</button>
+  </div>
+
+  <div id="screen-title" class="screen">
+    <div class="logo">
+      <div class="l1">Tire la</div>
+      <div class="l2">Goupille !</div>
+      <div class="l3">Chats contre Chiens</div>
+    </div>
+    <p class="tag">Brutus a faim. Retire les goupilles dans le bon ordre pour que les croquettes lui tombent dans la gueule… sans lave, et sans chat !</p>
+    <button class="btn play" data-act="play">▶ JOUER</button>
+    <div id="levels"></div>
+    <div class="rules">
+      <span>💧 L'eau fait fuir les chats</span>
+      <span>🔥 La lave brûle tout le monde</span>
+      <span>💧 + 🔥 = 🪨 pierre</span>
+      <span>🐱 Un chat libre attaque Brutus</span>
+    </div>
+    <button class="round corner" data-act="mute">🔊</button>
+  </div>
+
+  <div id="screen-end" class="screen dim hidden">
+    <div class="box">
+      <img id="end-img" src="" alt="">
+      <h2 id="end-title"></h2>
+      <div id="end-stars" class="stars"></div>
+      <p id="end-text"></p>
+      <button class="btn play" data-act="next" id="btn-next">NIVEAU SUIVANT ▶</button>
+      <button class="btn gold hidden" data-act="hint2" id="btn-hint2">💡 RÉESSAYER AVEC UN INDICE</button>
+      <div class="pair">
+        <button class="btn blue" data-act="restart">REJOUER</button>
+        <button class="btn grey" data-act="menu">NIVEAUX</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="loading">Chargement…</div>
+
+  <script src="js/levels.js"></script>
+  <script src="js/sim.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
